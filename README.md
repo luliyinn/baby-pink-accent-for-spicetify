@@ -2,7 +2,7 @@
 
 a simple spicetify theme that changes the default green elements to baby pink !
 
-## Preview
+## preview
 ![preview](screenshot.png)
 
 ## installation
