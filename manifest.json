@@ -1,0 +1,15 @@
+{
+  "name": "baby pink accent",
+  "description": "changes the default green elements to a baby pink color !",
+  "preview": "preview.png",
+  "readme": "README.md",
+  "usercss": "user.css",
+  "schemes": "color.ini",
+  "authors": [
+    {
+      "name": "luliyinn",
+      "url": "https://github.com/luliyinn"
+    }
+  ],
+  "tags": ["pink", "pastel", "baby pink", "minimal"]
+}

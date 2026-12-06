@@ -1,0 +1,19 @@
+button[data-testid="play-button"] > span,
+button[data-testid="play-button"] > div,
+.encore-bright-accent-set {
+    --background-base: var(--spice-button);
+    --background-highlight: var(--spice-button-active);
+    --background-press: var(--spice-button-active);
+    background-color: var(--spice-button);
+}
+
+button[data-testid="play-button"]:hover > span,
+button[data-testid="play-button"]:hover > div,
+.encore-bright-accent-set:hover {
+    background-color: var(--spice-button-active);
+}
+
+img[src*="equaliser-animated-green"],
+img[src*="equaliser-animated"] {
+    filter: brightness(0) invert(89%) sepia(15%) saturate(1050%) hue-rotate(290deg) brightness(104%) contrast(101%) !important;
+}
