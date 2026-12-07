@@ -1,16 +1,13 @@
-button[data-testid="play-button"] > span,
-button[data-testid="play-button"] > div,
-.encore-bright-accent-set {
-    --background-base: var(--spice-button);
-    --background-highlight: var(--spice-button-active);
-    --background-press: var(--spice-button-active);
-    background-color: var(--spice-button);
-}
-
-button[data-testid="play-button"]:hover > span,
-button[data-testid="play-button"]:hover > div,
-.encore-bright-accent-set:hover {
-    background-color: var(--spice-button-active);
+.encore-dark-theme .encore-bright-accent-set,
+.encore-dark-theme .encore-bright-accent-set *,
+.encore-dark-theme .encore-bright-accent-set:hover,
+.encore-dark-theme .encore-bright-accent-set:focus-visible {
+    --background-base: #ffe5f4 !important;
+    --background-highlight: #ffe5f4 !important;
+    --background-press: #ffc2e6 !important;
+    --background-elevated-base: #ffe5f4 !important;
+    --background-elevated-highlight: #ffe5f4 !important;
+    --background-elevated-press: #ffc2e6 !important;
 }
 
 img[src*="equaliser-animated-green"],
